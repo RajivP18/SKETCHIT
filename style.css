@@ -401,3 +401,47 @@ hr { border-color: rgba(212,180,120,0.1) !important; }
 
 /* Hide streamlit file uploader drag-drop area when image is shown */
 [data-testid="stFileUploaderPreviews"] { display: none !important; }
+
+
+/* ── Refined footer + GitHub profile link ─────────────────── */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: rgba(232,224,212,0.48);
+  letter-spacing: 0.035em;
+}
+.footer-credit strong {
+  color: rgba(232,224,212,0.82);
+  font-weight: 600;
+}
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  color: #d4b478 !important;
+  text-decoration: none !important;
+  border: 1px solid rgba(212,180,120,0.28);
+  border-radius: 999px;
+  padding: 0.48rem 0.85rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+.github-link svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+.github-link:hover {
+  color: #0e0e0e !important;
+  background: #d4b478;
+  border-color: #d4b478;
+  transform: translateY(-2px);
+}
+@media (max-width: 560px) {
+  .footer { flex-direction: column; gap: 0.8rem; }
+}
